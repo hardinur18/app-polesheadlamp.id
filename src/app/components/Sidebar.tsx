@@ -74,6 +74,7 @@ const NAV_GROUPS: NavGroup[] = [
         children: [
           { icon: Megaphone, label: 'Iklan Harian', id: 'daily-ads', permission: 'ads.view_daily' },
           { icon: TrendingUp, label: 'Monitoring Iklan', id: 'ads-monitoring', permission: 'monitoring.marketing.view' },
+          { icon: Users, label: 'Creator Marketplace', id: 'creator-marketplace', permission: 'monitoring.marketing.view' },
           { icon: Target, label: 'OKR CS', id: 'cs-okr-report', permission: 'cs_okr.view' },
           { icon: Share2, label: 'Affiliate', id: 'affiliates', permission: 'affiliate.view' },
         ],

@@ -7,6 +7,7 @@ import permissionsRoute from "./permissions.tsx";
 import payrollRoute from "./payroll.tsx";
 import telegramRoute from "./telegram.tsx";
 import metaMessagingRoute from "./meta_messaging.tsx";
+import metaCreatorMarketplaceRoute from "./meta_creator_marketplace.tsx";
 import googleAdsRoute from "./google_ads.tsx";
 import tiktokAdsRoute from "./tiktok_ads.tsx";
 import {
@@ -132,6 +133,7 @@ app.route("/make-server-f781cd00/permissions", permissionsRoute);
 app.route("/make-server-f781cd00/payroll", payrollRoute);
 app.route("/make-server-f781cd00/telegram", telegramRoute);
 app.route("/make-server-f781cd00/meta/messaging", metaMessagingRoute);
+app.route("/make-server-f781cd00/meta/creator-marketplace", metaCreatorMarketplaceRoute);
 app.route("/make-server-f781cd00/google", googleAdsRoute);
 app.route("/make-server-f781cd00/tiktok", tiktokAdsRoute);
 
